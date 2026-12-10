@@ -5,7 +5,6 @@
 - id: smoke
   demo: smoke
   status: "In progress"
-  target: "Target: SIGGRAPH 2027"
   title: "3D scene reconstruction through smoke"
   text: "Reconstructing a clean 3D scene from multi-view video filmed through drifting smoke."
   tags: ["3D Gaussian Splatting", "3D reconstruction", "Inverse rendering", "Physics-based smoke model", "Multi-view video"]
@@ -13,7 +12,6 @@
 - id: tryon
   demo: tryon
   status: "In progress"
-  target: "Target: SIGGRAPH 2027"
   title: "Size-aware virtual try-on"
   text: "Virtual try-on that respects the real size of the garment, built on a multi-size garment dataset I collected."
   tags: ["Diffusion models", "Virtual try-on", "Controllable generation", "3D Gaussian Splatting", "Custom dataset"]
