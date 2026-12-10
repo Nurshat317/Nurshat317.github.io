@@ -9,9 +9,9 @@
   tag: "PRC, under submission"
   text: "Neural-operator super-resolution of heavy-ion hydrodynamic fields with nuclear-physics collaborators. A factorized FNO with a learned decoder beats a BasicVSR++ baseline and works across grid resolutions with one set of weights."
 
-- title: "Physics evaluation of video generation models"
+- title: "Physics evaluation of video world models"
   tag: "Benchmark"
-  text: "A causal benchmark that tests whether video generation models respond to physical interventions. Across six open models, 51 of 53 tested conditions were intervention-blind."
+  text: "A causal benchmark that tests whether video generation models, used as world models, respond to physical interventions. Across six open models, 51 of 53 tested conditions were intervention-blind."
 
 - title: "Learning-augmented fluid simulation"
   tag: "PASC 2024"

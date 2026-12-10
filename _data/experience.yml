@@ -3,7 +3,7 @@
 - role: "Graduate Research Assistant"
   org: "Vanderbilt University"
   when: "Aug 2022 – Present"
-  text: "Research with Prof. David Hyde on simulation and learning for fluid flows: neural surrogates and finite element solvers for natural convection, neural-operator super-resolution of relativistic hydrodynamics, 3D scene reconstruction through smoke, size-aware virtual try-on, and physics evaluation of video generation models."
+  text: "Research with Prof. David Hyde on simulation and learning for fluid flows: neural surrogates and finite element solvers for natural convection, neural-operator super-resolution of relativistic hydrodynamics, 3D scene reconstruction through smoke, size-aware virtual try-on, and physics evaluation of video world models."
 
 - role: "Software Engineering Intern"
   org: "Amazon Web Services (AWS)"
