@@ -60,10 +60,35 @@ layout: site
 <section class="section section--tint" id="research">
   <div class="container">
     <header class="section-head"><span class="section-head__num">02</span><h2>Research</h2></header>
+    <h3 class="label">Current projects</h3>
+    <div class="projects">
+      {%- for p in site.data.projects %}
+      <article class="project" id="project-{{ p.id }}">
+        <div class="project__figure">
+          {% include site/demo-{{ p.demo }}.html %}
+        </div>
+        <div class="project__body">
+          <div class="pub__meta"><span class="badge">{{ p.status }}</span>{% if p.target %}<span class="badge badge--muted">{{ p.target }}</span>{% endif %}</div>
+          <h3 class="project__title">{{ p.title }}</h3>
+          <p class="project__text">{{ p.text }}</p>
+          {%- if p.points %}
+          <ul class="project__points">
+            {%- for pt in p.points %}<li>{{ pt }}</li>{% endfor %}
+          </ul>
+          {%- endif %}
+          <ul class="chips">
+            {%- for t in p.tags %}<li class="chip">{{ t }}</li>{% endfor %}
+          </ul>
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+
+    <h3 class="label label--spaced">More research</h3>
     <div class="cards">
       {%- for r in site.data.research %}
       <article class="card">
-        <span class="card__num">{{ forloop.index | prepend: "0" }}</span>
+        <span class="card__num">{{ r.tag }}</span>
         <h3 class="card__title">{{ r.title }}</h3>
         <p class="card__text">{{ r.text }}</p>
       </article>

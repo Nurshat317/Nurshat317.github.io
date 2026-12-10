@@ -9,6 +9,20 @@
 #   image_pad   set to true for diagrams, so they do not touch the frame
 #   links       list of {label, url}
 
+- title: "Controlling Incubation Time and Flow Dynamics in Porous Silicon Paper-Based Biosensors Combining Vertical Flow and Lateral Flow"
+  authors: "Huijin An, **Nurshat Mangnike**, [David Hyde](https://dabh.io/#), Paul E. Laibinis, Andrea K. Locke, Sharon M. Weiss"
+  venue: "ACS Applied Materials & Interfaces, 2026"
+  badge: "ACS AMI 2026"
+  image: /images/pubs/psi-biosensor.webp
+  image_full: /images/pubs/psi-biosensor-full.webp
+  image_pad: true
+  image_alt: "Schematic of the paper-based porous silicon biosensor: an analyte droplet flows down through the porous silicon sensing membrane, along a wax-printed paper channel and into an absorbent pad; a curve shows the sensing signal rising with incubation time"
+  links:
+    - label: Paper
+      url: https://doi.org/10.1021/acsami.6c17721
+    - label: Code
+      url: https://github.com/Nurshat317/psi-paper-imbibition-comsol
+
 - title: "A Neural Surrogate Approach for Simulating Natural Convection Problems"
   authors: "**Nurshat Menglik**, Alex Shao, [David Hyde](https://dabh.io/#)"
   venue: "Journal of Computational Physics"
@@ -21,6 +35,22 @@
   links:
     - label: arXiv
       url: https://arxiv.org/abs/2606.25259
+    - label: Code
+      url: https://github.com/Nurshat317/NeuralConvection
+    - label: 2D dataset
+      url: https://huggingface.co/datasets/NurshatMenglik/NeuralConvection_2D_TrainTest
+    - label: 3D dataset
+      url: https://huggingface.co/datasets/NurshatMenglik/NeuralConvection_3D_TrainTest
+
+- title: "LagFNO: One Fourier Neural Operator for Super-Resolving Coarse Relativistic Hydrodynamics at Any Grid"
+  authors: "**Nurshat Mangnike**, Simon Kassman, Henry Hirvonen, Teerthal Patel, Mayank Singh, Jean-François Paquet, [David Hyde](https://dabh.io/#)"
+  venue: "Physical Review C"
+  badge: "PRC"
+  status: "Under submission"
+  image: /images/pubs/lagfno-fields.webp
+  image_full: /images/pubs/lagfno-fields-full.webp
+  image_pad: true
+  image_alt: "Energy density and velocity of a heavy-ion collision: coarse 128 by 128 input, bicubic upsampling and LagFNO output with their error maps, and the fine 512 by 512 target. LagFNO's error is about a third of bicubic's"
 
 - title: "Toward Improving Boussinesq Flow Simulations by Learning with Compressible Flow"
   authors: "**Nurshat Mangnike**, [David Hyde](https://dabh.io/#)"
@@ -35,8 +65,8 @@
 
 - title: "Semi-Analytical Surface Tension Model for Free Surface Flows"
   authors: "**N. Menglik**, H. Yao, Y. Zheng, J. Shi, Y. Qiao, [X. He](https://peridynamics.com/)"
-  venue: "IEEE Conference on Virtual Reality + 3D User Interfaces (IEEE VR), Poster, 2022"
-  badge: "IEEE VR 2022"
+  venue: "IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW), 2022"
+  badge: "IEEE VRW 2022"
   image: /images/pubs/tear.webp
   image_full: /images/Tear.png
   image_alt: "Rendered close-ups of simulated tears running down a face"

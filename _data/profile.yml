@@ -1,32 +1,32 @@
 # Education, teaching, awards, skills and interests shown on the home page.
 
 education:
-  - degree: "Ph.D. in Computer Science"
+  - degree: "Ph.D. candidate in Computer Science"
     school: "Vanderbilt University"
-    when: "2022 – 2027 (expected)"
-    note: "Advisor: David Hyde"
+    when: "2022 – May 2027 (expected)"
+    note: "Advisor: David Hyde. Dissertation: Digital Twins of Fluid Flows via Simulation and Learning"
   - degree: "B.S. in Computer Science"
     school: "Peking University"
     when: "2022"
 
 interests:
   - Physics simulation
-  - Computer graphics
   - Scientific machine learning
+  - Neural operators
+  - Computer graphics
   - Generative models
   - 3D computer vision
-  - Parallel computing
+  - LLM agents and post-training
 
 # Teaching assistantships, newest first.
 teaching:
+  - course: "Numerical Methods for Computer Science and Engineering"
+    terms: "Fall 2023, Fall 2024, Fall 2026"
   - course: "Applied Machine Learning"
     terms: "Spring 2026"
   - course: "Quantum Computing"
     code: "CS 3891/5891"
     terms: "Spring 2024, Spring 2025"
-  - course: "Numerical Methods"
-    code: "CS 3891/5891"
-    terms: "Fall 2023, Fall 2024"
   - course: "Principles of Operating Systems"
     code: "CS 3281"
     terms: "Fall 2022"
@@ -38,17 +38,19 @@ awards:
   - title: "Russell G. Hamilton Scholar"
     org: "Vanderbilt University"
     year: 2022
-  - title: "1st Place, FortyAU Award for VR Project"
+  - title: "1st Place, FortyAU Award ($4,000)"
     org: "Vanderbilt University"
     year: 2022
-    note: "“Accessibility Quest” uses VR to help city designers improve urban accessibility for people with disabilities."
+    note: "“Accessibility Quest,” a VR tool for assessing urban accessibility for people with disabilities."
 
 skills:
-  - group: "Languages"
-    items: [C/C++, Python, "C#", MATLAB, JavaScript, TypeScript]
-  - group: "ML and numerics"
-    items: [CUDA, PyTorch, TensorFlow, JAX, FEniCS, COMSOL Multiphysics, Mathematica]
-  - group: "Graphics"
-    items: [OpenGL, Houdini, Unity, Blender]
+  - group: "Programming"
+    items: [Python, C/C++, CUDA, "C#", JavaScript/TypeScript, MATLAB]
+  - group: "ML and generative modeling"
+    items: [PyTorch, JAX, TensorFlow, "Neural operators (FNO)", Physics-informed networks, Diffusion and flow matching, Implicit neural representations, 3D Gaussian Splatting, VLM fine-tuning]
+  - group: "Simulation and HPC"
+    items: [FEniCSx, COMSOL, "FEM / SPH / MPM / PBD solvers", Pseudo-spectral solvers, Parallel HPC workflows, OpenGL, Houdini, Unity]
+  - group: "Software and cloud"
+    items: [AWS, Google Cloud Run, FastAPI, Next.js, PostgreSQL, Git/GitHub]
   - group: "Spoken"
     items: ["Uyghur (native)", "Mandarin (fluent)", "English (fluent)"]

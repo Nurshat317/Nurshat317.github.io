@@ -59,6 +59,70 @@
     sections.forEach(function (s) { spy.observe(s); });
   }
 
+  /* ---------- Project figure: scene behind smoke (before / after) ---------- */
+  var reduceMotionAll = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function setSeg(buttons, on) {
+    Array.prototype.forEach.call(buttons, function (b) {
+      b.classList.toggle("is-on", b === on);
+      b.setAttribute("aria-pressed", String(b === on));
+    });
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll("[data-smoke]"), function (fig) {
+    var stage = fig.querySelector(".smoke__stage");
+    var video = fig.querySelector("video");
+    var after = fig.querySelector(".smoke__after");
+    var range = fig.querySelector(".smoke__range");
+    var scenes = fig.querySelectorAll("[data-scene]");
+    var visible = false;
+
+    range.addEventListener("input", function () { stage.style.setProperty("--cut", range.value + "%"); });
+
+    function play() {
+      if (reduceMotionAll || !visible) return;
+      if (!video.getAttribute("src")) video.setAttribute("src", video.getAttribute("data-src"));
+      var p = video.play(); if (p && p.catch) p.catch(function () { /* autoplay refused: the poster stays */ });
+    }
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting;
+        if (visible) play(); else video.pause();
+      }, { rootMargin: "200px 0px" }).observe(stage);
+    } else { visible = true; play(); }
+
+    Array.prototype.forEach.call(scenes, function (btn) {
+      btn.addEventListener("click", function () {
+        var name = btn.getAttribute("data-scene");
+        setSeg(scenes, btn);
+        after.src = after.src.replace(/[a-z]+-recovered\.webp/, name + "-recovered.webp");
+        after.alt = "Recovered " + name + " scene with the smoke removed";
+        video.poster = video.poster.replace(/[a-z]+-smoky\.webp/, name + "-smoky.webp");
+        video.setAttribute("data-src", video.getAttribute("data-src").replace(/smoke-[a-z]+\.mp4/, "smoke-" + name + ".mp4"));
+        video.removeAttribute("src"); video.load();
+        play();
+      });
+    });
+  });
+
+  /* ---------- Project figure: try-on (before / after, by size) ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tryon]"), function (fig) {
+    var stage = fig.querySelector(".smoke__stage");
+    var after = fig.querySelector(".smoke__after");
+    var range = fig.querySelector(".smoke__range");
+    var sizes = fig.querySelectorAll("[data-size]");
+    range.addEventListener("input", function () { stage.style.setProperty("--cut", range.value + "%"); });
+    Array.prototype.forEach.call(sizes, function (btn) {
+      var name = btn.getAttribute("data-size");
+      new Image().src = after.src.replace(/size-[a-z]+\.webp/, "size-" + name + ".webp");   // preload: instant switch
+      btn.addEventListener("click", function () {
+        setSeg(sizes, btn);
+        after.src = after.src.replace(/size-[a-z]+\.webp/, "size-" + name + ".webp");
+        after.alt = "Generated image of the same person wearing a green T-shirt in size " + name.toUpperCase() + "; face covered";
+        fig.querySelector("[data-tryon-size]").textContent = name.toUpperCase();
+      });
+    });
+  });
+
   /* ---------- Hero flow field ----------
      Tracer particles advected through a time-varying 2D velocity field. The field is
      derived from a stream function psi, u = dpsi/dy and v = -dpsi/dx, so it is

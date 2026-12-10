@@ -1,0 +1,30 @@
+{%- comment %}
+  Before/after figure for the smoke project. A looping clip of the smoky input sits on top of the recovered
+  scene and is clipped by the slider. Assets: /video/projects/smoke-<scene>.mp4, /images/projects/smoke/.
+{% endcomment -%}
+<figure class="demo smoke" data-smoke>
+  <div class="demo__bar">
+    <div class="seg" role="group" aria-label="Scene">
+      <button class="seg__btn is-on" type="button" aria-pressed="true" data-scene="kitchen">Kitchen</button>
+      <button class="seg__btn" type="button" aria-pressed="false" data-scene="garden">Garden</button>
+      <button class="seg__btn" type="button" aria-pressed="false" data-scene="truck">Truck</button>
+      <button class="seg__btn" type="button" aria-pressed="false" data-scene="bonsai">Bonsai</button>
+    </div>
+  </div>
+
+  <div class="smoke__stage" style="--cut: 50%">
+    <img class="smoke__after" src="{{ '/images/projects/smoke/kitchen-recovered.webp' | relative_url }}" alt="Recovered kitchen scene with the smoke removed" width="512" height="512" loading="lazy" decoding="async">
+    <video class="smoke__before" muted loop playsinline preload="none"
+           poster="{{ '/images/projects/smoke/kitchen-smoky.webp' | relative_url }}"
+           data-src="{{ '/video/projects/smoke-kitchen.mp4' | relative_url }}"
+           aria-label="Input video: the same view through drifting smoke"></video>
+    <span class="smoke__tag smoke__tag--l">Smoky input</span>
+    <span class="smoke__tag smoke__tag--r">Recovered scene</span>
+    <span class="smoke__handle" aria-hidden="true"><span></span></span>
+    <input class="smoke__range" type="range" min="0" max="100" value="50" step="0.5" aria-label="Reveal the recovered scene">
+  </div>
+
+  <figcaption class="demo__cap">
+    Drag to compare. Scenes are public captures (Mip-NeRF 360, Tanks and Temples) with simulated smoke.
+  </figcaption>
+</figure>
