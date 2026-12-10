@@ -19,4 +19,4 @@ My research sits between machine learning, physics simulation and 3D graphics. R
 
 I am most interested in where these meet: neural and physically based rendering, fast and differentiable simulators for robotics, and world models that respect physics. For more detail, see my [resume](/files/Nurshat_Resume.pdf).
 
-Outside of research I enjoy football (soccer), drawing, cooking, photography, bodybuilding, reading and hiking.
+Outside of research I enjoy football (soccer), golf, drawing, cooking, photography, bodybuilding, reading and hiking.
