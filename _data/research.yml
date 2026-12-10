@@ -1,10 +1,6 @@
 # Other research threads, shown as cards under the featured projects on the home page.
 # `tag` is the small label above the title.
 
-- title: "LLM post-training and agentic systems"
-  tag: "Current"
-  text: "Multi-agent LLM systems with typed tools, durable human-in-the-loop execution, and graph memory that uses GNN reasoning to select the most useful context; post-training pipelines for open-weight models with LoRA SFT, DPO, and RL with value-based memory credit."
-
 - title: "Neural surrogates for natural convection"
   tag: "JCP, under review"
   text: "An implicit monolithic mixed finite element solver for Boussinesq and compressible flow, 2D and 3D training datasets generated with parallel FEniCSx pipelines, and Fourier Neural Operator surrogates trained on them."
